@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: Please cite this software version and the associated article.
+title: 'The cortical column as a tuned receiver: a network mechanism for temporal-interference
+  stimulation'
+authors:
+- family-names: Ruffini
+  given-names: Giulio
+  affiliation: Neuroelectrics / BCOM
+  orcid: https://orcid.org/0000-0003-3084-0177
+- family-names: Salvador
+  given-names: Ricardo
+  affiliation: Neuroelectrics / BCOM
+  orcid: https://orcid.org/0000-0003-1235-6533
+- family-names: Mercadal
+  given-names: Borja
+  affiliation: Neuroelectrics / BCOM
+  orcid: https://orcid.org/0000-0002-0941-6796
+- family-names: de Palma Aristides
+  given-names: Raul
+  affiliation: BCOM / IFISC (UIB-CSIC)
+  orcid: https://orcid.org/0000-0002-0255-2293
+- family-names: Castaldo
+  given-names: Francesca
+  affiliation: Neuroelectrics / BCOM
+  orcid: https://orcid.org/0000-0002-4947-4552
+- family-names: Canals
+  given-names: Santiago
+  affiliation: Instituto de Neurociencias (CSIC-UMH)
+  orcid: https://orcid.org/0000-0003-2175-8139
+- family-names: Mirasso
+  given-names: Claudio
+  affiliation: IFISC (UIB-CSIC)
+  orcid: https://orcid.org/0000-0003-2980-7038
+repository-code: https://github.com/giulioruffini/TI-demodulation-paper
+license:
+- CC-BY-4.0
+- CC-BY-SA-4.0
+version: 0.15.0-draft34
+date-released: 2026-12-16
+keywords:
+- temporal interference
+- transcranial stimulation
+- neural mass model
+- envelope demodulation
+- Hopf bifurcation
+- cross-frequency coupling

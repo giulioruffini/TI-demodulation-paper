@@ -1,0 +1,45 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Giulio Ruffini, Ricardo Salvador, Borja Mercadal,
+Raul de Palma Aristides, Francesca Castaldo, Santiago Canals, and Claudio Mirasso.
+
+The figures, data files, and source code in this repository are licensed under the
+Creative Commons Attribution 4.0 International License, except for the files listed
+under "Files derived from IXI" below.
+
+You are free to:
+  - Share — copy and redistribute the material in any medium or format
+  - Adapt — remix, transform, and build upon the material for any purpose, even
+    commercially
+
+Under the following terms:
+  - Attribution — You must give appropriate credit, provide a link to the license,
+    and indicate if changes were made. You may do so in any reasonable manner, but
+    not in any way that suggests the licensor endorses you or your use.
+
+No additional restrictions — You may not apply legal terms or technological measures
+that legally restrict others from doing anything the license permits.
+
+Files derived from IXI (CC BY-SA 4.0)
+
+The following files are adaptations of IXI002 from the IXI dataset
+(https://brain-development.org/ixi-dataset/), which is made available under CC BY-SA 3.0
+(https://creativecommons.org/licenses/by-sa/3.0/legalcode). They are licensed under the
+Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0,
+https://creativecommons.org/licenses/by-sa/4.0/legalcode), as Section 4(b)(ii) of CC BY-SA
+3.0 permits:
+  - code/fem_quadmaps.npz (an IXI002 T1 slice, per-voxel maps, and hippocampus and brain
+    masks on that slice);
+  - figures/fig_fem.pdf and figures/fig_fem.png (Fig. 14, drawn over the IXI002 T1 slice).
+Attribution: IXI dataset (https://brain-development.org/ixi-dataset/), subject IXI002.
+Changes: head-model segmentation, finite-element field solves, and derived maps, as
+described in docs/fem_ixi002_violante.md. The code that produced these files remains under
+CC BY 4.0.
+
+For attribution, see CITATION.cff.
+
+Full license text:
+  Human-readable summary: https://creativecommons.org/licenses/by/4.0/
+  Legal code:             https://creativecommons.org/licenses/by/4.0/legalcode
+
+SPDX-License-Identifier: CC-BY-4.0 AND CC-BY-SA-4.0
