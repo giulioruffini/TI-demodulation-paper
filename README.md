@@ -5,6 +5,10 @@ a network mechanism for temporal-interference stimulation*, by Giulio Ruffini,
 Ricardo Salvador, Borja Mercadal, Raul de Palma Aristides, Francesca Castaldo,
 Santiago Canals and Claudio Mirasso.
 
+The [reader’s guide to the evidence](README_AI.md) links the paper’s claims to
+the public files. It includes a Python check of the hippocampal maps in Table 2
+and a test of the single-carrier control in Figure 13.
+
 The simulations separate membrane polarization, nonlinear detection and circuit
 amplification. The figure numbers below refer to the journal manuscript. The
 [November 2026 preprint](https://doi.org/10.5281/zenodo.24145177) predates the
