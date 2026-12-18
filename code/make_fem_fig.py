@@ -23,7 +23,8 @@ FIGS = os.environ.get("TN_FIGDIR") or os.path.join(os.path.dirname(HERE), "figur
 os.makedirs(FIGS, exist_ok=True)
 for f in ("fem_quadmaps.npz", "fem_quadmaps.json"):
     if not os.path.exists(os.path.join(HERE, f)):
-        raise SystemExit(f"{f} not found -- run fem_quadmaps.py first.")
+        raise SystemExit(f"{f} not found -- it is distributed in code/; regenerating it "
+                         "requires Neuroelectrics' nonpublic TI library.")
 D = np.load(os.path.join(HERE, "fem_quadmaps.npz"))
 R = json.load(open(os.path.join(HERE, "fem_quadmaps.json"), encoding="utf-8"))
 

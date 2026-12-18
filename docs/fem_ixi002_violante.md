@@ -25,8 +25,10 @@ No signed DC-source or mean-response map is computed.
 | atlas label (sensitivity) | SimNIBS 3.2.3 (mni2subject, nonlinear MNI transform) |
 | FEM solves and field recovery | Neuroelectrics' nonpublic TI library |
 | hippocampal laminar coordinate (orientation comparison) | HippUnfold 1.5.2-pre.2 (DeKraker et al. 2022), Docker image; settings below |
-| maps, statistics, Fig. 14 | `code/fem_quadmaps.json`, `code/fem_quadmaps.npz`, `code/make_fem_fig.py` |
-| field orientation and interface numbers | `code/fem_orientation_interface.json` |
+| maps and statistics (outputs: `code/fem_quadmaps.json`, `code/fem_quadmaps.npz`) | Neuroelectrics' nonpublic TI library |
+| field orientation and interface numbers (output: `code/fem_orientation_interface.json`) | Neuroelectrics' nonpublic TI library |
+| Fig. 14, redrawn from the released outputs | `code/make_fem_fig.py` |
+| check of the released outputs | `code/check_fem_integration.py` |
 
 ## Head model and solver
 
@@ -61,10 +63,10 @@ Sweep (primary montage): posterior share `I_2 / (I_1 + I_2)` = 0.100 to 0.900 in
 of 0.025.
 
 The manuscript denotes the field per unit current by `F_j`, in (V/m)/mA, and
-expresses pair currents in mA. The producer uses amperes throughout and denotes
-its fields per unit current by `E_j`, in (V/m)/A. Thus the manuscript's `F_j`
-equals the producer's `E_j / 1000`; multiplying by the corresponding current
-gives the same applied field.
+expresses pair currents in mA. The producer step, in Neuroelectrics' nonpublic TI
+library, uses amperes throughout and denotes its fields per unit current by `E_j`,
+in (V/m)/A. Thus the manuscript's `F_j` equals the producer's `E_j / 1000`;
+multiplying by the corresponding current gives the same applied field.
 
 ## Orientation
 
@@ -160,8 +162,9 @@ interface statistics. Both JSON summaries include the hashes of the source
 inputs. The legacy key `inputs_sha512` in `fem_quadmaps.json` contains
 BLAKE2b-512 hashes.
 
-Regenerating the fields and region labels requires the original IXI002 inputs
-and Neuroelectrics' nonpublic TI library. The interface calculation also uses
-the mesh and nodal potentials. This distribution includes neither the solver
-nor these inputs. The IXI002 image slice and field maps carry the attribution
+Recomputing the head-model results (the fields, region labels, maps, statistics,
+and orientation and interface numbers) requires the original IXI002 fields and
+labels and Neuroelectrics' nonpublic TI library; the interface analysis also
+requires the mesh and electric potentials. This distribution includes neither
+the library nor these inputs. The IXI002 image slice and field maps carry the attribution
 and license in [LICENSE](../LICENSE).

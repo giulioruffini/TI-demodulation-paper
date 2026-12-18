@@ -35,8 +35,8 @@ repository-code: https://github.com/giulioruffini/TI-demodulation-paper
 license:
 - CC-BY-4.0
 - CC-BY-SA-4.0
-version: 0.15.0-draft34
-date-released: 2026-12-16
+version: 0.15.0-draft35
+date-released: 2026-12-18
 keywords:
 - temporal interference
 - transcranial stimulation
